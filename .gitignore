@@ -1,0 +1,9 @@
+dist/
+build.rsp
+*.pending
+*.user
+*.suo
+.vs/
+bin/
+obj/
+HANDOFF_CONTEXTO_IA.md

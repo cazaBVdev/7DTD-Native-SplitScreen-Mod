@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="7DTD_NativeSplitScreen" />
+    <DisplayName value="7 Days to Die Native Split-Screen (2-4 Players)" />
+    <Description value="True native single-window offline split-screen for 2-4 players with independent controller and UI support." />
+    <Author value="cazaBVdev" />
+    <Version value="1.7.4" />
+</xml>

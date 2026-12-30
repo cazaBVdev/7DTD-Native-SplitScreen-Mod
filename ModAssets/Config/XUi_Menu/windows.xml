@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+	<insertafter xpath="/windows/window[@name='mainMenu']/grid[@controller='MainMenuButtons']/mainmenubutton[@name='btnPlayGame']">
+		<mainmenubutton name="btnSplitScreen" width="400" height="50" caption="PANTALLA DIVIDIDA (2-4J)" />
+	</insertafter>
+</configs>
